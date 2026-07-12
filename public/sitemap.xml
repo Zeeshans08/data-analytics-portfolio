@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://your-domain.vercel.app/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://your-domain.vercel.app/resume</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://your-domain.vercel.app/projects/retail-sales-performance</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://your-domain.vercel.app/projects/hr-attrition-analysis</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://your-domain.vercel.app/projects/marketing-campaign-roi</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://your-domain.vercel.app/projects/finance-expense-tracking</loc>
+    <priority>0.8</priority>
+  </url>
+</urlset>
